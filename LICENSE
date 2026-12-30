@@ -1,0 +1,52 @@
+License & Derivative Provenance Notice
+======================================
+
+Scope of This License
+---------------------
+The MIT License below applies specifically to the custom modifications,
+layout variants, and documentation authored in this repository—specifically:
+
+1. Custom layout variants added to `xkb/symbols/ph`:
+   - `qwerty-tgl-latin` ("Tagalog-Latin (QWERTY, Latin)")
+   - `qwerty-tgl-b17` ("Tagalog-B17 (QWERTY, Baybayin)")
+   - `qwerty-tgl-b17atbp` ("Tagalog-B17atbp (QWERTY, Baybayin)")
+
+Upstream Attribution & Preserved Licenses
+-----------------------------------------
+This project is a derivative work based on the X Keyboard Extension (XKB)
+configuration files from upstream `xkeyboard-config`:
+  https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config
+
+Specifically, `xkb/symbols/ph` extends the Philippines National Keyboard Layout
+originally contributed by JC John Sese Cuneta and the Ubuntu Philippines LoCo
+Team. All original copyright headers and comments are preserved intact inside
+the source files, and all upstream license notices remain in full force as
+documented in the accompanying `COPYING` file.
+
+-------------------------------------------------------------------------------
+
+MIT/X11 License
+
+Copyright (c) 2026 Roel Cantada
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Except as contained in this notice, the name of a copyright holder shall
+not be used in advertising or otherwise to promote the sale, use or
+other dealings in this Software without prior written authorization of
+the copyright holder.
